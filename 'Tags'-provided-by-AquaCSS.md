@@ -1,6 +1,6 @@
 This article documents the tags provided by AquaCSS.
 
-#Header
+# Header
 
 This 'tag' touches both of the screen edges. Use by adding
 ```HTML
@@ -8,8 +8,9 @@ This 'tag' touches both of the screen edges. Use by adding
 <--!Code Here--!>
 </div>
 ```
-
-#Card
+# Banner
+Banner is identical to Header, except that elements below will be closer to the banner.
+# Card
 
 This 'tag' is a item that is the most interactive. Use by adding
 ```HTML
@@ -17,5 +18,15 @@ This 'tag' is a item that is the most interactive. Use by adding
 <--!Code Here--!>
 </div>
 ```
+# Sidebar
+Make a bar that sits on a specified side of the screen.
 
+# Left
+Makes the element float left.
+
+# Right
+Makes the element float right
+
+# Center
+Centers the element.
 More maybe added in the future.
